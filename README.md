@@ -1,4 +1,4 @@
-# Mohamed Yasser
+# Mohamed Yasser Hegazy
 
 First-year Computers and Control Systems Engineering student at Mansoura University, Egypt, graduating in 2030.
 
